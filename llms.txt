@@ -1,0 +1,29 @@
+# SonusZen Routine Guide
+
+> Independent routine guide for SonusZen, a once-daily hearing wellness supplement. Affiliate-supported, separate from the maker and every seller. Facts checked 7 December 2026.
+
+## Key facts
+- Take 1 capsule daily with 8 oz of water; store away from heat, light and humidity; 60 capsules per bottle.
+- No allergen statement on the label.
+- Ordered online from the vendor's page.
+- Refunds: 60 days, all bottles returned, buyer pays return postage.
+- Nobody seems to have run a clinical trial on the finished capsule, as far as we found.
+- Label lines (per serving): Vitamin C (as ascorbic acid) 60 mg (67% DV); Niacin (as niacinamide) 2.5 mg (16% DV); Vitamin B-6 (as pyridoxal-5-phosphate) 3.4 mg (200% DV); Folate 170 mcg DFE (100 mcg folic acid) (43% DV); Vitamin B-12 (as cyanocobalamin) 100 mcg (4167% DV); Hawthorn (Crataegus monogyna) Berry Extract 175 mg; Garlic (Allium sativum) Powder 150 mg; Olive (Olea europaea) Leaf Extract 125 mg; Hibiscus (Hibiscus sabdariffa) Flower Powder 100 mg; Buchu (Agathosma betulina) Leaf Concentrate 25 mg; Juniper (Juniperus communis) Berry Powder 15 mg; Green Tea (Camellia sinensis) 50% Extract 15 mg
+- Prices per order page: Two-Bottle Routine $79/bottle, total $158 (Shipping: $9.99), Six-Bottle Routine $49/bottle, total $294 (Shipping costs nothing), Three-Bottle Routine $69/bottle, total $207 (No shipping charge)
+- Seller guarantee: 60 days (seller terms apply)
+- Sold through the official website; BuyGoods is the retailer
+
+## Main pages
+- [Home](https://sonuszen-us.vercel.app/): overview and product information
+- [Benefits](https://sonuszen-us.vercel.app/#benefits)
+- [How It Works](https://sonuszen-us.vercel.app/#how-it-works)
+- [Ingredients](https://sonuszen-us.vercel.app/#ingredients)
+- [Pricing](https://sonuszen-us.vercel.app/#pricing)
+- [FAQ](https://sonuszen-us.vercel.app/#faqs)
+- [Sources](https://sonuszen-us.vercel.app/#sources): educational resources
+- [Privacy Policy](https://sonuszen-us.vercel.app/privacy-policy/)
+- [Terms of Use](https://sonuszen-us.vercel.app/terms-of-use/)
+- [FDA Disclaimer](https://sonuszen-us.vercel.app/fda-disclaimer/)
+- [Affiliate Disclosure](https://sonuszen-us.vercel.app/affiliate-disclosure/)
+- [Shipping Policy](https://sonuszen-us.vercel.app/shipping-policy/)
+- [Refund Policy](https://sonuszen-us.vercel.app/refund-policy/)
